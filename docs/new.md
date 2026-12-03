@@ -318,6 +318,7 @@ slug: /
 | 2026.12.6 | 广播  | J-WAVE 81.3FM『ADEKA KLEINE WUNDER』#62 12:00～12:54 | |  |
 | 2026.12.6 | Live  | 『Erika Ikuta Premium Billboard Live 2026』神奈川県 ビルボードライブ横浜 ［1st］OPEN 15:00 / START 16:00 | |  |
 | 2026.12.6 | Live  | 『Erika Ikuta Premium Billboard Live 2026』神奈川県 ビルボードライブ横浜 ［2nd］OPEN 18:00 / START 19:00| |  |
+| 2026.12.10 | 电视剧  | 『波うららかに、めおと日和2』#9 深見芙美子 役 22:00~ | |  |
 | 2026.12.20 | Live  | 『クラシック音楽館』武満徹 NHK音楽祭関連企画『ASOBIBA TAKEMITSU』放送『』 21:00~23:00 | |  |
 | 2026.12.23 | Live  | 『Erika Ikuta Premium Billboard Live 2026』東京都 ビルボードライブ東京 ［1st］OPEN 16:30 / START 17:30| |  |
 | 2026.12.23 | Live  | 『Erika Ikuta Premium Billboard Live 2026』東京都 ビルボードライブ東京 ［2nd］OPEN 19:30 / START 20:30| |  |
