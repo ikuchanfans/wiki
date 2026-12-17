@@ -332,6 +332,7 @@ slug: /
 | 2026.12.20 | Live  | 『クラシック音楽館』武満徹 NHK音楽祭関連企画『ASOBIBA TAKEMITSU』放送『さようなら』『明日ハ晴レカナ、曇リカナ』 21:00~23:00 | |  |
 | 2026.12.23 | Live  | 『Erika Ikuta Premium Billboard Live 2026』東京都 ビルボードライブ東京 ［1st］OPEN 16:30 / START 17:30| |  |
 | 2026.12.23 | Live  | 『Erika Ikuta Premium Billboard Live 2026』東京都 ビルボードライブ東京 ［2nd］OPEN 19:30 / START 20:30| |  |
+| 2026.12.24 | 电视剧  | 『波うららかに、めおと日和2』#11 深見芙美子 役 22:00~ | |  |
 | 2027.1.20 | solo  | Blu-ray『Erika Ikuta Tour 2026『I.K.T』～I Know Tomorrow ～』発売 | |  |
 | 2027.1.22 | Event  | 『Erika Ikuta Birthday Event 2027』Zepp Haneda (TOKYO) 昼公演　OPEN 14:00 / START 15:00 | |  |
 | 2027.1.22 | Event  | 『Erika Ikuta Birthday Event 2027』Zepp Haneda (TOKYO) 夜公演　OPEN 17:30 / START 18:30 | |  |
