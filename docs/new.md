@@ -338,3 +338,4 @@ slug: /
 | 2027.1.22 | Event  | 『Erika Ikuta Birthday Event 2027』Zepp Haneda (TOKYO) 昼公演　OPEN 14:00 / START 15:00 | |  |
 | 2027.1.22 | Event  | 『Erika Ikuta Birthday Event 2027』Zepp Haneda (TOKYO) 夜公演　OPEN 17:30 / START 18:30 | |  |
 | 2027.1.30 | 音乐  | 『Venue101』 紅白振り返りスペシャル MC 23:00～ 嘉宾:『』『』『』| |  |
+| 2027.7.7 | 电视剧  | 『波うららかに、めおと日和2』Blu-ray&DVD-BOX の発売 | |  |
