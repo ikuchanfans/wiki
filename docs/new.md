@@ -334,6 +334,7 @@ slug: /
 | 2026.12.23 | Live  | 『Erika Ikuta Premium Billboard Live 2026』東京都 ビルボードライブ東京 ［2nd］OPEN 19:30 / START 20:30| |  |
 | 2026.12.24 | 电视剧  | 『波うららかに、めおと日和2』#11 深見芙美子 役 22:00~ | |  |
 | 2026.12.27 | 广播  | J-WAVE 81.3FM『ADEKA KLEINE WUNDER』#65 12:00～12:54 | |  |
+| 2027.1.3 | 广播  | J-WAVE 81.3FM『ADEKA KLEINE WUNDER』#66 12:00～12:54 | |  |
 | 2027.1.3 | 番组  | 『バナナマンのせっかくグルメ！！』 17:00～ | |  |
 | 2027.1.20 | solo  | Blu-ray『Erika Ikuta Tour 2026『I.K.T』～I Know Tomorrow ～』発売 | |  |
 | 2027.1.22 | Event  | 『Erika Ikuta Birthday Event 2027』Zepp Haneda (TOKYO) 昼公演　OPEN 14:00 / START 15:00 | |  |
